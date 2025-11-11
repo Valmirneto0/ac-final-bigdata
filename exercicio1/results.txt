@@ -1,0 +1,23 @@
+============================================================
+EXERCÍCIO 1: WORDCOUNT COM MAPREDUCE
+============================================================
+
+Total de palavras únicas: 18
+
+Top 15 palavras mais frequentes:
+------------------------------------------------------------
+ 1. data                :   6
+ 2. big                 :   5
+ 3. is                  :   3
+ 4. the                 :   2
+ 5. future              :   2
+ 6. analytics           :   2
+ 7. of                  :   1
+ 8. technology          :   1
+ 9. science             :   1
+10. uses                :   1
+11. driven              :   1
+12. and                 :   1
+13. important           :   1
+14. for                 :   1
+15. business            :   1

@@ -1,0 +1,31 @@
+services:
+  bigdata-spark:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bigdata-spark
+    
+    environment:
+      - SPARK_MASTER=local[*]
+      - PYTHONUNBUFFERED=1
+      - JAVA_HOME=/usr/lib/jvm/default-java
+      - SPARK_HOME=/opt/spark
+      - PYTHONPATH=/opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.5-src.zip
+      
+    ports:
+      - "4040:4040"
+      - "8080:8080"
+      - "8081:8081"
+      
+    mem_limit: 6g
+    mem_reservation: 4g
+    cpus: 4
+    
+    restart: "no"
+    
+    healthcheck:
+      test: ["CMD", "python", "-c", "import pyspark; print('Spark OK')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s

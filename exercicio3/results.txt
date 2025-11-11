@@ -1,0 +1,28 @@
+================================================================================
+EXERCÍCIO 3: ANÁLISE DE SENTIMENTOS EM REVIEWS
+================================================================================
+
+😊 DISTRIBUIÇÃO GERAL DE SENTIMENTOS:
+--------------------------------------------------------------------------------
+Negativo        : 29 ( 29.0%)
+Neutro          : 29 ( 29.0%)
+Positivo        : 42 ( 42.0%)
+
+📦 ANÁLISE POR PRODUTO:
+--------------------------------------------------------------------------------
+PROD002 -> {'product_id': 'PROD002', 'positive': 9, 'negative': 6, 'neutral': 5, 'total': 20}
+PROD004 -> {'product_id': 'PROD004', 'positive': 9, 'negative': 6, 'neutral': 5, 'total': 20}
+PROD005 -> {'product_id': 'PROD005', 'positive': 9, 'negative': 6, 'neutral': 9, 'total': 24}
+PROD003 -> {'product_id': 'PROD003', 'positive': 12, 'negative': 6, 'neutral': 5, 'total': 23}
+PROD001 -> {'product_id': 'PROD001', 'positive': 3, 'negative': 5, 'neutral': 5, 'total': 13}
+
+📝 TOP PALAVRAS POR SENTIMENTO:
+--------------------------------------------------------------------------------
+NEUTRO: [('produto', 12), ('dentro', 8), ('ok', 8), ('nem', 8), ('o', 7)]
+POSITIVO: [('produto', 14), ('fantástico', 13), ('muito', 12), ('compra', 10), ('bom', 8)]
+NEGATIVO: [('experiência', 9), ('pavoroso', 8), ('odiei', 8), ('a', 8), ('compra', 7)]
+
+🔍 CONCORDÂNCIA (Rating vs Sentimento):
+--------------------------------------------------------------------------------
+Total Matches: 68
+Total Mismatches: 32
